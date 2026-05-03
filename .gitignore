@@ -1,0 +1,17 @@
+# Ağır Python kütüphaneleri (Asla yüklenmemeli)
+**/nlp_env/
+**/venv/
+**/env/
+**/*.dll
+**/Lib/
+**/site-packages/
+
+# Java çıktıları
+**/target/
+**/bin/
+**/*.class
+
+# VS Code ve OS sistem dosyaları
+.vscode/
+.DS_Store
+__pycache__/
