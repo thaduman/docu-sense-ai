@@ -1,4 +1,4 @@
-# Ağır Python kütüphaneleri (Asla yüklenmemeli)
+# Ağır Python kütüphaneleri
 **/nlp_env/
 **/venv/
 **/env/
@@ -11,7 +11,7 @@
 **/bin/
 **/*.class
 
-# VS Code ve OS sistem dosyaları
+# Gereksiz sistem dosyaları
 .vscode/
 .DS_Store
 __pycache__/
